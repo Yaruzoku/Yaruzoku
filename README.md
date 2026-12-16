@@ -43,7 +43,7 @@ Windows · Linux · VirtualBox · Git · GitHub · JSON · CLI
 ## Certifications
 
 * Google Cybersecurity Certificate — **[Completed](https://coursera.org/share/1e4eb5a7b2d3b8cd355f90919c440a98)**
-* Practical Malware Analysis & Triage (PMAT) — **Planned**
+* Practical Malware Analysis & Triage (PMAT) — **In Progress**
 * Practical Malware Research Professional (PMRP) — **Planned**
 
 ## Direction
